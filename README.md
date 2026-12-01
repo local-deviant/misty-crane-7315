@@ -1,8 +1,8 @@
-# NAMA-REPO-ACAK
+# misty-crane-7315
 
 [![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
-[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/local-deviant/NAMA-REPO-ACAK/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
-[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/local-deviant/NAMA-REPO-ACAK/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/local-deviant/misty-crane-7315/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/local-deviant/misty-crane-7315/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Deep-dip recovery rider: a bot that trades Coinbase Wrapped BTC (cbBTC) against USDC minute by minute on make.fun's bars-replay/v1 harness. It sits in cash, waits for a fall of at least 0.80% from the recent high that has already started to turn back up, buys the whole account once, and rides the recovery with a trailing exit, a conditional time limit, and a wide stop.
 
